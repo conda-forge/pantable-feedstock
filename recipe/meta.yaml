@@ -1,5 +1,5 @@
 {% set name = "pantable" %}
-{% set version = "0.15.0" %}
+{% set version = "0.15.1" %}
 
 
 package:
@@ -7,8 +7,8 @@ package:
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/pantable-{{ version }}.tar.gz
-  sha256: 0288b928f10525b36b42b21d1c9150b0b3db05d10e739dafff31f425e82ccfe3
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/pantable-{{ version }}.tar.gz
+  sha256: 15cba720aba09ba383b63d0a53332aabc1d7647e5e60de9d4128fe5c54553414
 
 build:
   noarch: python
